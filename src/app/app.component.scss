@@ -1,0 +1,29 @@
+
+
+.navbar-nav .nav-link.active {
+    color: #fff !important;
+    background-color: #007bff;
+    border-radius: 5px;
+    font-weight: 600;
+    padding: 8px 15px;
+}
+
+.navbar-nav .nav-link.active {
+    color: red !important;
+    font-weight: bold;
+}
+.navbar-nav .nav-link.active {
+    color: blue !important;
+    border-bottom: 3px solid blue;
+}
+
+.mat-toolbar.mat-primary {
+    background: hotpink;
+    color: #fff;
+}
+
+a.active {
+  background-color: #3f51b5 !important;
+  color: white !important;
+  font-weight: 600;
+}

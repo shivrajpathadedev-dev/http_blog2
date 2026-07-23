@@ -1,0 +1,29 @@
+.post-card {
+  width: 400px;
+  height: auto;        // fixed height remove
+  min-height: unset;   // min-height remove
+  margin: 10px auto;
+  padding: 10px 15px;
+
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card-header-center {
+  margin-bottom: 5px;
+}
+
+.post-content {
+  padding: 8px 5px;
+  margin: 0;
+}
+
+.post-content p {
+  margin: 0;
+}
+
+mat-card-actions {
+  padding: 10px 15px 15px 15px !important;
+  margin: 0;
+}
