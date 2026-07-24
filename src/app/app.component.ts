@@ -17,7 +17,6 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     this._spinnerService.isLoadingObj$.subscribe(flag => {
-      console.log('APP SPINNER VALUE =>', flag);
       this.islOading = flag;
       this.cdr.detectChanges()
     });
